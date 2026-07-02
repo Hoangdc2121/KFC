@@ -1,0 +1,151 @@
+/* header */
+.header {
+  .img {
+    background-image: url("./../img/logo.png");
+    width: 100px;
+    height: 100px;
+    background-size: cover;
+    margin-top: 10px;
+  }
+  h1 {
+    margin-top: 20px;
+    background-color: red;
+    color: white;
+  }
+}
+
+.header-content {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.intro {
+  background-color: brown;
+  margin-top: 20px;
+
+  .intro-text {
+    h1 {
+      text-align: center;
+      color: #fff;
+      font-size: 40px;
+      margin: 30px 0;
+    }
+    p {
+      color: #fff;
+      font-size: 30px;
+    }
+    b {
+      color: black;
+    }
+    .intro-img {
+      margin-top: 40px;
+      width: 50%;
+      height: 700px;
+      background: url("../img/about-pic-1.png");
+      background-repeat: no-repeat;
+      background-size: contain;
+    }
+  }
+}
+
+.development {
+  margin-top: 30px;
+  background-color: brown;
+  h1 {
+    color: #fff;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 40px;
+  }
+  ul {
+    li {
+      color: #fff;
+      font-size: 25px;
+    }
+  }
+  .development-img {
+    margin-top: 40px;
+    width: 50%;
+    height: 700px;
+    background: url("./../img/about-pic-3.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+}
+
+.water-price {
+  h1 {
+    text-align: center;
+  }
+  table {
+    width: 900px;
+    height: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    tr {
+      th,
+      td {
+        border: 1px solid #000;
+        padding: 10px;
+        text-align: center;
+      }
+      .hot {
+        text-align: left;
+      }
+      .cold {
+        text-align: right;
+      }
+      .green-tea {
+        background-image: url(./../img/greentea.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        text-align: right;
+      }
+      .black-tea {
+        background-image: url(./../img/blacktea.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+      .olong-tea {
+        background-image: url(./../img/olongtea.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+      .fruit-tea {
+        background-image: url(./../img/fruit.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+      .milk-tea {
+        background-image: url(./../img/milktea.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+    }
+  }
+}
+
+/* new */
+.body2 {
+  background-color: #888;
+}
+
+.header2 {
+  .header-content {
+    background-color: #fff;
+    width: 60%;
+    margin-top: 40px;
+    h1 {
+      color: brown;
+      text-align: center;
+      font-size: 40px;
+    }
+    .img {
+      background-image: url(./../img/poster.jpg);
+      width: 100%;
+      height: 1550px;
+      background-repeat: no-repeat;
+      background-size: contain;
+    }
+  }
+}
